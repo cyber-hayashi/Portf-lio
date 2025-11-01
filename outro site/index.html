@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoTech Garage - Oficina Mecânica Especializada</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>AutoTech</h1>
+                    <span>Garage</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#services" class="nav-link">Serviços</a></li>
+                    <li><a href="#about" class="nav-link">Sobre</a></li>
+                    <li><a href="#team" class="nav-link">Equipe</a></li>
+                    <li><a href="#contact" class="nav-link">Contato</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1>Especialistas em Manutenção Automotiva</h1>
+                <p>Mais de 15 anos de experiência cuidando do seu veículo com qualidade, confiança e tecnologia de ponta.</p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn btn-primary">Nossos Serviços</a>
+                    <a href="#contact" class="btn btn-outline">Agendar Serviço</a>
+                </div>
+                <div class="hero-features">
+                    <div class="feature">
+                        <i class="fas fa-tools"></i>
+                        <span>Equipamentos Modernos</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-certificate"></i>
+                        <span>Mecânicos Certificados</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-clock"></i>
+                        <span>Atendimento Rápido</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Serviços Especializados</h2>
+            <p class="section-subtitle">Manutenção profissional com equipamentos de última geração e mecânicos certificados</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-oil-can"></i>
+                    </div>
+                    <h3>Troca de Óleo</h3>
+                    <p>Troca de óleo do motor com óleos de primeira qualidade e filtros originais.</p>
+                    <ul class="service-list">
+                        <li>Óleo sintético e semissintético</li>
+                        <li>Filtros originais</li>
+                        <li>Verificação completa</li>
+                    </ul>
+                    <div class="service-price">A partir de R$ 80</div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car-battery"></i>
+                    </div>
+                    <h3>Sistema Elétrico</h3>
+                    <p>Diagnóstico e reparo completo do sistema elétrico do seu veículo.</p>
+                    <ul class="service-list">
+                        <li>Bateria e alternador</li>
+                        <li>Sistema de ignição</li>
+                        <li>Instalação de acessórios</li>
+                    </ul>
+                    <div class="service-price">A partir de R$ 120</div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <h3>Motor</h3>
+                    <p>Manutenção e reparo completo do motor, desde ajustes até revisões gerais.</p>
+                    <ul class="service-list">
+                        <li>Revisão geral</li>
+                        <li>Retífica de motor</li>
+                        <li>Troca de peças</li>
+                    </ul>
+                    <div class="service-price">Orçamento</div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car-crash"></i>
+                    </div>
+                    <h3>Freios</h3>
+                    <p>Manutenção completa do sistema de freios para sua segurança.</p>
+                    <ul class="service-list">
+                        <li>Pastilhas e discos</li>
+                        <li>Fluido de freio</li>
+                        <li>Sistema ABS</li>
+                    </ul>
+                    <div class="service-price">A partir de R$ 150</div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-thermometer-half"></i>
+                    </div>
+                    <h3>Ar Condicionado</h3>
+                    <p>Limpeza, manutenção e reparo do sistema de ar condicionado.</p>
+                    <ul class="service-list">
+                        <li>Limpeza do sistema</li>
+                        <li>Troca de filtros</li>
+                        <li>Recarga de gás</li>
+                    </ul>
+                    <div class="service-price">A partir de R$ 90</div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Diagnóstico</h3>
+                    <p>Diagnóstico computadorizado completo com equipamentos de última geração.</p>
+                    <ul class="service-list">
+                        <li>Scanner automotivo</li>
+                        <li>Relatório detalhado</li>
+                        <li>Recomendações técnicas</li>
+                    </ul>
+                    <div class="service-price">A partir de R$ 60</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Nossa História</h2>
+                    <p>A AutoTech Garage foi fundada em 2008 com o objetivo de oferecer serviços automotivos de alta qualidade na região. Começamos como uma pequena oficina familiar e hoje somos referência em manutenção automotiva.</p>
+                    <p>Nossa equipe é formada por mecânicos experientes e certificados, que passam por treinamentos constantes para acompanhar as inovações tecnológicas do setor automotivo.</p>
+                    
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>15+</h3>
+                            <p>Anos de experiência</p>
+                        </div>
+                        <div class="stat">
+                            <h3>5000+</h3>
+                            <p>Veículos atendidos</p>
+                        </div>
+                        <div class="stat">
+                            <h3>98%</h3>
+                            <p>Clientes satisfeitos</p>
+                        </div>
+                        <div class="stat">
+                            <h3>24h</h3>
+                            <p>Guincho disponível</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-wrench"></i>
+                        <p>Oficina Moderna</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team">
+        <div class="container">
+            <h2>Nossa Equipe</h2>
+            <p class="section-subtitle">Profissionais qualificados e experientes para cuidar do seu veículo</p>
+            
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-image">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Carlos Silva</h3>
+                    <p class="member-role">Proprietário & Mecânico Chefe</p>
+                    <p class="member-description">15 anos de experiência em manutenção automotiva, especialista em motores.</p>
+                    <div class="member-specialties">
+                        <span>Motores</span>
+                        <span>Diagnóstico</span>
+                        <span>Gestão</span>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-image">
+                        <i class="fas fa-user-cog"></i>
+                    </div>
+                    <h3>João Santos</h3>
+                    <p class="member-role">Mecânico Especialista</p>
+                    <p class="member-description">10 anos de experiência, especialista em sistema elétrico e eletrônica.</p>
+                    <div class="member-specialties">
+                        <span>Elétrica</span>
+                        <span>Eletrônica</span>
+                        <span>Injeção</span>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-image">
+                        <i class="fas fa-user-hard-hat"></i>
+                    </div>
+                    <h3>Pedro Oliveira</h3>
+                    <p class="member-role">Mecânico Sênior</p>
+                    <p class="member-description">8 anos de experiência, especialista em freios e suspensão.</p>
+                    <div class="member-specialties">
+                        <span>Freios</span>
+                        <span>Suspensão</span>
+                        <span>Alinhamento</span>
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-image">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <h3>Ana Costa</h3>
+                    <p class="member-role">Atendimento ao Cliente</p>
+                    <p class="member-description">Responsável pelo atendimento e agendamento de serviços.</p>
+                    <div class="member-specialties">
+                        <span>Atendimento</span>
+                        <span>Agendamento</span>
+                        <span>Orçamentos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <p class="section-subtitle">Agende seu serviço ou tire suas dúvidas conosco</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Endereço</h4>
+                            <p>Rua das Oficinas, 123<br>Centro - São Paulo/SP<br>CEP: 01234-567</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Telefone</h4>
+                            <p>(11) 3456-7890<br>(11) 98765-4321</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Horário de Funcionamento</h4>
+                            <p>Segunda a Sexta: 7:00 - 18:00<br>Sábado: 7:00 - 12:00<br>Domingo: Fechado</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>E-mail</h4>
+                            <p>contato@autotechgarage.com.br<br>orcamento@autotechgarage.com.br</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" placeholder="Seu nome" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Seu e-mail" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="tel" placeholder="Seu telefone" required>
+                            </div>
+                            <div class="form-group">
+                                <select required>
+                                    <option value="">Tipo de serviço</option>
+                                    <option value="troca-oleo">Troca de óleo</option>
+                                    <option value="freios">Freios</option>
+                                    <option value="motor">Motor</option>
+                                    <option value="eletrica">Sistema elétrico</option>
+                                    <option value="ar-condicionado">Ar condicionado</option>
+                                    <option value="diagnostico">Diagnóstico</option>
+                                    <option value="outros">Outros</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Descreva o problema ou serviço desejado" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <h3>AutoTech Garage</h3>
+                        <p>Sua oficina de confiança</p>
+                    </div>
+                    <p>Especialistas em manutenção automotiva com mais de 15 anos de experiência no mercado.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Serviços</h4>
+                    <ul>
+                        <li><a href="#">Troca de óleo</a></li>
+                        <li><a href="#">Sistema elétrico</a></li>
+                        <li><a href="#">Manutenção de motor</a></li>
+                        <li><a href="#">Sistema de freios</a></li>
+                        <li><a href="#">Ar condicionado</a></li>
+                        <li><a href="#">Diagnóstico</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Links Úteis</h4>
+                    <ul>
+                        <li><a href="#">Sobre nós</a></li>
+                        <li><a href="#">Nossa equipe</a></li>
+                        <li><a href="#">Orçamento online</a></li>
+                        <li><a href="#">Agendamento</a></li>
+                        <li><a href="#">Depoimentos</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> Rua das Oficinas, 123 - Centro/SP</p>
+                        <p><i class="fas fa-phone"></i> (11) 3456-7890</p>
+                        <p><i class="fas fa-envelope"></i> contato@autotechgarage.com.br</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 AutoTech Garage. Todos os direitos reservados. | Desenvolvido para demonstração</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

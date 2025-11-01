@@ -1,0 +1,99 @@
+/* Elementos decorativos clássicos adicionais */
+
+/* Ornamentos decorativos */
+.ornament {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--accent-color);
+    margin: 3rem 0;
+}
+
+.ornament::before,
+.ornament::after {
+    content: '❦';
+    margin: 0 20px;
+    opacity: 0.6;
+}
+
+/* Scroll suave clássico */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Seleção de texto personalizada */
+::selection {
+    background: var(--accent-color);
+    color: var(--white);
+}
+
+::-moz-selection {
+    background: var(--accent-color);
+    color: var(--white);
+}
+
+/* Efeitos de hover elegantes */
+.elegant-hover {
+    transition: var(--transition);
+    position: relative;
+}
+
+.elegant-hover::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent, rgba(184, 134, 11, 0.1), transparent);
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.elegant-hover:hover::before {
+    opacity: 1;
+}
+
+/* Estilo clássico para links */
+a {
+    color: var(--accent-color);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+a:hover {
+    color: var(--gold-accent);
+    text-decoration: underline;
+}
+
+/* Melhoria na acessibilidade */
+*:focus {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
+/* Estilo para citações clássicas */
+blockquote {
+    border-left: 4px solid var(--accent-color);
+    padding: 1rem 2rem;
+    margin: 2rem 0;
+    background: var(--cream);
+    font-style: italic;
+    font-family: 'Crimson Text', serif;
+    font-size: 1.2rem;
+}
+
+blockquote::before {
+    content: '"';
+    font-size: 3rem;
+    color: var(--accent-color);
+    line-height: 0;
+    margin-right: 10px;
+}
+
+blockquote::after {
+    content: '"';
+    font-size: 3rem;
+    color: var(--accent-color);
+    line-height: 0;
+    margin-left: 10px;
+}

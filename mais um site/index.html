@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuralFlow AI - Soluções Inteligentes para o Futuro</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>Neural<span>Flow</span></h1>
+                    <span class="tagline">AI Solutions</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#solutions" class="nav-link">Soluções</a></li>
+                    <li><a href="#technology" class="nav-link">Tecnologia</a></li>
+                    <li><a href="#cases" class="nav-link">Cases</a></li>
+                    <li><a href="#about" class="nav-link">Sobre</a></li>
+                    <li><a href="#contact" class="nav-link">Contato</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="#demo" class="btn-demo">Demo Gratuita</a>
+                    <div class="hamburger">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="neural-network"></div>
+            <div class="floating-particles"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-icon">🤖</span>
+                    <span>Liderando a Revolução da IA</span>
+                </div>
+                <h1>
+                    <span class="gradient-text">Transforme</span> seu negócio com 
+                    <span class="ai-typing" data-words="Inteligência Artificial,Machine Learning,Deep Learning,Automação Inteligente"></span>
+                </h1>
+                <p class="hero-description">
+                    Desenvolvemos soluções de IA personalizadas que automatizam processos, 
+                    otimizam operações e impulsionam o crescimento do seu negócio para a era digital.
+                </p>
+                <div class="hero-actions">
+                    <a href="#demo" class="btn btn-primary">
+                        <i class="fas fa-rocket"></i>
+                        Começar Agora
+                    </a>
+                    <button class="btn btn-secondary" onclick="openAIChat()">
+                        <i class="fas fa-robot"></i>
+                        Testar IA
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-target="250">0</span>
+                        <span class="stat-label">Projetos Entregues</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="98">0</span>
+                        <span class="stat-suffix">%</span>
+                        <span class="stat-label">Precisão dos Modelos</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="500">0</span>
+                        <span class="stat-suffix">M</span>
+                        <span class="stat-label">Dados Processados</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="ai-brain">
+                    <div class="brain-core"></div>
+                    <div class="brain-connections"></div>
+                    <div class="data-streams"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="solutions">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nossas <span class="gradient-text">Soluções</span></h2>
+                <p>Tecnologias de IA avançadas para revolucionar seu negócio</p>
+            </div>
+            
+            <div class="solutions-grid">
+                <div class="solution-card" data-category="automation">
+                    <div class="card-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Automação Inteligente</h3>
+                    <p>Automatize processos complexos com IA que aprende e se adapta continuamente às necessidades do seu negócio.</p>
+                    <ul class="feature-list">
+                        <li>RPA com Machine Learning</li>
+                        <li>Workflows Inteligentes</li>
+                        <li>Otimização Automática</li>
+                    </ul>
+                    <div class="card-footer">
+                        <span class="tech-stack">Python • TensorFlow • AutoML</span>
+                        <a href="#" class="learn-more">Saiba Mais <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="solution-card" data-category="analytics">
+                    <div class="card-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Analytics Preditiva</h3>
+                    <p>Antecipe tendências e tome decisões baseadas em dados com modelos preditivos de alta precisão.</p>
+                    <ul class="feature-list">
+                        <li>Forecasting Avançado</li>
+                        <li>Análise de Sentimento</li>
+                        <li>Detecção de Anomalias</li>
+                    </ul>
+                    <div class="card-footer">
+                        <span class="tech-stack">R • Scikit-learn • Apache Spark</span>
+                        <a href="#" class="learn-more">Saiba Mais <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="solution-card" data-category="nlp">
+                    <div class="card-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Processamento de Linguagem</h3>
+                    <p>Extraia insights valiosos de textos e crie experiências conversacionais inteligentes.</p>
+                    <ul class="feature-list">
+                        <li>Chatbots Avançados</li>
+                        <li>Análise de Documentos</li>
+                        <li>Tradução Automática</li>
+                    </ul>
+                    <div class="card-footer">
+                        <span class="tech-stack">GPT • BERT • spaCy</span>
+                        <a href="#" class="learn-more">Saiba Mais <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="solution-card" data-category="vision">
+                    <div class="card-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Visão Computacional</h3>
+                    <p>Analise imagens e vídeos automaticamente para extrair informações e automatizar inspeções.</p>
+                    <ul class="feature-list">
+                        <li>Reconhecimento de Objetos</li>
+                        <li>Análise Facial</li>
+                        <li>Controle de Qualidade</li>
+                    </ul>
+                    <div class="card-footer">
+                        <span class="tech-stack">OpenCV • YOLO • PyTorch</span>
+                        <a href="#" class="learn-more">Saiba Mais <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="solution-card" data-category="recommendation">
+                    <div class="card-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Sistemas de Recomendação</h3>
+                    <p>Personalize experiências e aumente conversões com algoritmos de recomendação inteligentes.</p>
+                    <ul class="feature-list">
+                        <li>Filtragem Colaborativa</li>
+                        <li>Personalização em Tempo Real</li>
+                        <li>A/B Testing Inteligente</li>
+                    </ul>
+                    <div class="card-footer">
+                        <span class="tech-stack">Surprise • MLlib • Neo4j</span>
+                        <a href="#" class="learn-more">Saiba Mais <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="solution-card" data-category="optimization">
+                    <div class="card-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Otimização Inteligente</h3>
+                    <p>Otimize recursos, rotas e operações com algoritmos de IA para máxima eficiência.</p>
+                    <ul class="feature-list">
+                        <li>Otimização de Rotas</li>
+                        <li>Gestão de Recursos</li>
+                        <li>Planejamento Automático</li>
+                    </ul>
+                    <div class="card-footer">
+                        <span class="tech-stack">OR-Tools • Gurobi • CPLEX</span>
+                        <a href="#" class="learn-more">Saiba Mais <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section id="technology" class="technology">
+        <div class="container">
+            <div class="section-header">
+                <h2><span class="gradient-text">Tecnologia</span> de Ponta</h2>
+                <p>Utilizamos as mais avançadas ferramentas e frameworks de IA</p>
+            </div>
+            
+            <div class="tech-showcase">
+                <div class="tech-categories">
+                    <div class="tech-category active" data-category="frameworks">
+                        <i class="fas fa-code"></i>
+                        <span>Frameworks</span>
+                    </div>
+                    <div class="tech-category" data-category="cloud">
+                        <i class="fas fa-cloud"></i>
+                        <span>Cloud & MLOps</span>
+                    </div>
+                    <div class="tech-category" data-category="languages">
+                        <i class="fas fa-laptop-code"></i>
+                        <span>Linguagens</span>
+                    </div>
+                    <div class="tech-category" data-category="databases">
+                        <i class="fas fa-database"></i>
+                        <span>Bancos de Dados</span>
+                    </div>
+                </div>
+                
+                <div class="tech-content">
+                    <div class="tech-panel active" data-panel="frameworks">
+                        <div class="tech-grid">
+                            <div class="tech-item">
+                                <div class="tech-logo">🧠</div>
+                                <h4>TensorFlow</h4>
+                                <p>Framework principal para deep learning e redes neurais</p>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-logo">🔥</div>
+                                <h4>PyTorch</h4>
+                                <p>Flexibilidade para pesquisa e desenvolvimento de modelos</p>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-logo">⚡</div>
+                                <h4>FastAPI</h4>
+                                <p>APIs high-performance para modelos de machine learning</p>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-logo">🎯</div>
+                                <h4>Scikit-learn</h4>
+                                <p>Algoritmos clássicos de machine learning</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tech-panel" data-panel="cloud">
+                        <div class="tech-grid">
+                            <div class="tech-item">
+                                <div class="tech-logo">☁️</div>
+                                <h4>AWS SageMaker</h4>
+                                <p>Plataforma completa para MLOps na nuvem</p>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-logo">🐳</div>
+                                <h4>Docker & Kubernetes</h4>
+                                <p>Containerização e orquestração de modelos</p>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-logo">🔄</div>
+                                <h4>MLflow</h4>
+                                <p>Gestão completa do ciclo de vida de ML</p>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-logo">📊</div>
+                                <h4>Apache Airflow</h4>
+                                <p>Orquestração de pipelines de dados</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tech-panel" data-panel="languages">
+                        <div class="tech-grid">
+                            <div class="tech-item">
+                                <div class="tech-logo">🐍</div>
+                                <h4>Python</h4>
+                                <p>Linguagem principal para IA e ciência de dados</p>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-logo">📈</div>
+                                <h4>R</h4>
+                                <p>Análise estatística avançada e visualização</p>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-logo">⚡</div>
+                                <h4>Julia</h4>
+                                <p>Performance para computação científica</p>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-logo">🔧</div>
+                                <h4>Scala</h4>
+                                <p>Big data processing com Apache Spark</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tech-panel" data-panel="databases">
+                        <div class="tech-grid">
+                            <div class="tech-item">
+                                <div class="tech-logo">🗃️</div>
+                                <h4>PostgreSQL</h4>
+                                <p>Banco relacional com extensões para ML</p>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-logo">🔍</div>
+                                <h4>Elasticsearch</h4>
+                                <p>Search e analytics em tempo real</p>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-logo">📊</div>
+                                <h4>ClickHouse</h4>
+                                <p>Analytics de alta performance</p>
+                            </div>
+                            <div class="tech-item">
+                                <div class="tech-logo">🌐</div>
+                                <h4>Neo4j</h4>
+                                <p>Banco de grafos para redes neurais</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cases Section -->
+    <section id="cases" class="cases">
+        <div class="container">
+            <div class="section-header">
+                <h2>Cases de <span class="gradient-text">Sucesso</span></h2>
+                <p>Resultados reais que transformaram negócios</p>
+            </div>
+            
+            <div class="cases-grid">
+                <div class="case-card">
+                    <div class="case-header">
+                        <div class="case-company">
+                            <div class="company-logo">🏦</div>
+                            <div class="company-info">
+                                <h4>FinTech Brasil</h4>
+                                <span>Setor Financeiro</span>
+                            </div>
+                        </div>
+                        <div class="case-impact">+340% ROI</div>
+                    </div>
+                    <h3>Detecção de Fraudes em Tempo Real</h3>
+                    <p>Implementamos um sistema de ML que reduziu fraudes em 89% e melhorou a experiência do cliente com aprovações instantâneas.</p>
+                    <div class="case-metrics">
+                        <div class="metric">
+                            <span class="metric-value">89%</span>
+                            <span class="metric-label">Redução de Fraudes</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">2.3s</span>
+                            <span class="metric-label">Tempo de Análise</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">99.7%</span>
+                            <span class="metric-label">Precisão</span>
+                        </div>
+                    </div>
+                    <div class="case-tech">
+                        <span class="tech-tag">Deep Learning</span>
+                        <span class="tech-tag">Real-time Processing</span>
+                        <span class="tech-tag">Anomaly Detection</span>
+                    </div>
+                </div>
+
+                <div class="case-card">
+                    <div class="case-header">
+                        <div class="case-company">
+                            <div class="company-logo">🏭</div>
+                            <div class="company-info">
+                                <h4>Indústria Moderna</h4>
+                                <span>Manufatura</span>
+                            </div>
+                        </div>
+                        <div class="case-impact">+250% Eficiência</div>
+                    </div>
+                    <h3>Manutenção Preditiva Inteligente</h3>
+                    <p>Sistema de IoT + IA que prevê falhas em equipamentos, reduzindo paradas não planejadas em 75%.</p>
+                    <div class="case-metrics">
+                        <div class="metric">
+                            <span class="metric-value">75%</span>
+                            <span class="metric-label">Menos Paradas</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">15 dias</span>
+                            <span class="metric-label">Antecipação</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">R$2.5M</span>
+                            <span class="metric-label">Economia Anual</span>
+                        </div>
+                    </div>
+                    <div class="case-tech">
+                        <span class="tech-tag">IoT Analytics</span>
+                        <span class="tech-tag">Predictive Modeling</span>
+                        <span class="tech-tag">Time Series</span>
+                    </div>
+                </div>
+
+                <div class="case-card">
+                    <div class="case-header">
+                        <div class="case-company">
+                            <div class="company-logo">🛒</div>
+                            <div class="company-info">
+                                <h4>E-commerce Plus</h4>
+                                <span>Varejo Digital</span>
+                            </div>
+                        </div>
+                        <div class="case-impact">+180% Conversão</div>
+                    </div>
+                    <h3>Personalização Inteligente</h3>
+                    <p>Sistema de recomendação que aumentou as vendas através de experiências personalizadas em tempo real.</p>
+                    <div class="case-metrics">
+                        <div class="metric">
+                            <span class="metric-value">180%</span>
+                            <span class="metric-label">Aumento Vendas</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">45%</span>
+                            <span class="metric-label">Mais Engajamento</span>
+                        </div>
+                        <div class="metric">
+                            <span class="metric-value">32%</span>
+                            <span class="metric-label">Ticket Médio</span>
+                        </div>
+                    </div>
+                    <div class="case-tech">
+                        <span class="tech-tag">Recommendation Systems</span>
+                        <span class="tech-tag">Real-time ML</span>
+                        <span class="tech-tag">A/B Testing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Sobre a <span class="gradient-text">NeuralFlow</span></h2>
+                    <p>Fundada em 2020 por especialistas em IA de Stanford e MIT, a NeuralFlow está na vanguarda da revolução da inteligência artificial no Brasil.</p>
+                    <p>Nossa missão é democratizar o acesso à IA, oferecendo soluções personalizadas que transformam dados em insights acionáveis e automatizam processos complexos.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <h4>Certificações Internacionais</h4>
+                                <p>AWS, Google Cloud, Microsoft Azure</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h4>Equipe Especializada</h4>
+                                <p>PhDs em IA e cientistas de dados sênior</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <h4>Segurança & Compliance</h4>
+                                <p>LGPD, SOC2, ISO 27001</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-visual">
+                    <div class="team-grid">
+                        <div class="team-member">
+                            <div class="member-avatar">👨‍💻</div>
+                            <h4>Dr. João Silva</h4>
+                            <p>CEO & Chief AI Officer</p>
+                            <span class="member-credential">PhD Stanford • Ex-Google</span>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-avatar">👩‍🔬</div>
+                            <h4>Dra. Ana Costa</h4>
+                            <p>Head of Data Science</p>
+                            <span class="member-credential">PhD MIT • Ex-Amazon</span>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-avatar">👨‍💼</div>
+                            <h4>Carlos Santos</h4>
+                            <p>CTO & ML Engineer</p>
+                            <span class="member-credential">MS Berkeley • Ex-Meta</span>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-avatar">👩‍💼</div>
+                            <h4>Maria Oliveira</h4>
+                            <p>Head of Product</p>
+                            <span class="member-credential">MBA Wharton • Ex-Tesla</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Vamos <span class="gradient-text">Conversar</span></h2>
+                    <p>Pronto para transformar seu negócio com IA? Nossa equipe está aqui para ajudar.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-calendar-alt"></i>
+                            </div>
+                            <div class="method-content">
+                                <h4>Agende uma Consulta</h4>
+                                <p>Consultoria gratuita de 30 minutos</p>
+                                <a href="#" class="method-link">Agendar Agora</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="method-content">
+                                <h4>Ligue Agora</h4>
+                                <p>+55 (11) 9999-8888</p>
+                                <a href="tel:+5511999998888" class="method-link">Ligar</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-content">
+                                <h4>Envie um E-mail</h4>
+                                <p>contato@neuralflow.ai</p>
+                                <a href="mailto:contato@neuralflow.ai" class="method-link">Enviar E-mail</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form class="ai-form">
+                        <h3>Comece Seu Projeto de IA</h3>
+                        <p>Conte-nos sobre seu desafio e mostraremos como a IA pode resolvê-lo</p>
+                        
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="name">Nome Completo</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">E-mail Corporativo</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="company">Empresa</label>
+                                <input type="text" id="company" name="company" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="role">Cargo</label>
+                                <input type="text" id="role" name="role" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="challenge">Qual o seu maior desafio com dados/IA?</label>
+                            <select id="challenge" name="challenge" required>
+                                <option value="">Selecione uma opção</option>
+                                <option value="automation">Automação de Processos</option>
+                                <option value="analytics">Analytics Preditiva</option>
+                                <option value="personalization">Personalização</option>
+                                <option value="optimization">Otimização</option>
+                                <option value="nlp">Processamento de Linguagem</option>
+                                <option value="vision">Visão Computacional</option>
+                                <option value="other">Outro</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="budget">Orçamento Estimado</label>
+                            <select id="budget" name="budget" required>
+                                <option value="">Selecione uma faixa</option>
+                                <option value="50k-100k">R$ 50k - 100k</option>
+                                <option value="100k-500k">R$ 100k - 500k</option>
+                                <option value="500k-1m">R$ 500k - 1M</option>
+                                <option value="1m+">R$ 1M+</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="timeline">Timeline Desejado</label>
+                            <select id="timeline" name="timeline" required>
+                                <option value="">Selecione um prazo</option>
+                                <option value="asap">O mais rápido possível</option>
+                                <option value="3months">Até 3 meses</option>
+                                <option value="6months">Até 6 meses</option>
+                                <option value="1year">Até 1 ano</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="details">Detalhes do Projeto</label>
+                            <textarea id="details" name="details" rows="4" placeholder="Descreva seu projeto, dados disponíveis, objetivos esperados..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary full-width">
+                            <i class="fas fa-paper-plane"></i>
+                            Enviar Proposta
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3>Neural<span>Flow</span></h3>
+                        <p>Transformando o futuro com inteligência artificial</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Soluções</h4>
+                    <ul>
+                        <li><a href="#">Automação Inteligente</a></li>
+                        <li><a href="#">Analytics Preditiva</a></li>
+                        <li><a href="#">Processamento de Linguagem</a></li>
+                        <li><a href="#">Visão Computacional</a></li>
+                        <li><a href="#">Sistemas de Recomendação</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="#">Sobre Nós</a></li>
+                        <li><a href="#">Cases de Sucesso</a></li>
+                        <li><a href="#">Carreiras</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Imprensa</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><a href="#">Documentação</a></li>
+                        <li><a href="#">API Reference</a></li>
+                        <li><a href="#">Tutoriais</a></li>
+                        <li><a href="#">Webinars</a></li>
+                        <li><a href="#">Suporte</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> São Paulo, SP - Brasil</p>
+                        <p><i class="fas fa-phone"></i> +55 (11) 9999-8888</p>
+                        <p><i class="fas fa-envelope"></i> contato@neuralflow.ai</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>&copy; 2024 NeuralFlow AI. Todos os direitos reservados.</p>
+                    <div class="legal-links">
+                        <a href="#">Política de Privacidade</a>
+                        <a href="#">Termos de Uso</a>
+                        <a href="#">LGPD</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI Chat Modal -->
+    <div id="ai-chat-modal" class="ai-chat-modal">
+        <div class="ai-chat-container">
+            <div class="ai-chat-header">
+                <div class="ai-avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="ai-info">
+                    <h3>NeuralBot</h3>
+                    <span class="ai-status">
+                        <i class="fas fa-circle online"></i>
+                        Online - IA Ativa
+                    </span>
+                </div>
+                <button class="ai-chat-close" onclick="closeAIChat()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="ai-chat-messages" id="ai-chat-messages">
+                <div class="ai-message">
+                    <div class="message-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="message-content">
+                        <p>Olá! 👋 Eu sou o NeuralBot, a IA da NeuralFlow. Como posso ajudá-lo hoje?</p>
+                        <p><strong>Digite um número para começar:</strong></p>
+                        <div class="topic-menu">
+                            <div class="topic-item" onclick="sendQuickMessage('1')">
+                                <span class="topic-number">1</span>
+                                <span class="topic-text">🔧 Nossos Serviços</span>
+                            </div>
+                            <div class="topic-item" onclick="sendQuickMessage('2')">
+                                <span class="topic-number">2</span>
+                                <span class="topic-text">🤖 Machine Learning</span>
+                            </div>
+                            <div class="topic-item" onclick="sendQuickMessage('3')">
+                                <span class="topic-number">3</span>
+                                <span class="topic-text">💰 Solicitar Orçamento</span>
+                            </div>
+                            <div class="topic-item" onclick="sendQuickMessage('4')">
+                                <span class="topic-number">4</span>
+                                <span class="topic-text">💬 Chatbots Inteligentes</span>
+                            </div>
+                            <div class="topic-item" onclick="sendQuickMessage('5')">
+                                <span class="topic-number">5</span>
+                                <span class="topic-text">👁️ Computer Vision</span>
+                            </div>
+                            <div class="topic-item" onclick="sendQuickMessage('6')">
+                                <span class="topic-number">6</span>
+                                <span class="topic-text">🏢 Sobre a Empresa</span>
+                            </div>
+                            <div class="topic-item" onclick="sendQuickMessage('0')">
+                                <span class="topic-number">0</span>
+                                <span class="topic-text">📋 Ver Menu Completo</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="ai-chat-input">
+                <div class="input-container">
+                    <input type="text" id="ai-message-input" placeholder="Digite sua pergunta..." />
+                    <button onclick="sendMessage()" class="send-btn">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+                <div class="ai-typing" id="ai-typing" style="display: none;">
+                    <div class="typing-indicator">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <span>NeuralBot está digitando...</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

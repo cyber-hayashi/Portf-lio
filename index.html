@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Aurora - Cafeteria Artesanal</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/classic-extras.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>Café Aurora</h1>
+                    <span>Cafeteria Artesanal</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#about" class="nav-link">Sobre</a></li>
+                    <li><a href="#menu" class="nav-link">Cardápio</a></li>
+                    <li><a href="#gallery" class="nav-link">Galeria</a></li>
+                    <li><a href="#contact" class="nav-link">Contato</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Desperte seus sentidos com cada gole</h1>
+            <p class="lead">Descobra o sabor autêntico do café artesanal brasileiro, preparado com grãos selecionados e muito amor em nossa tradicional cafeteria.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Ver Cardápio</a>
+                <a href="#about" class="btn btn-outline">Nossa História</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="coffee-cup"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Nossa História</h2>
+                    <p>O Café Aurora nasceu em 2018 com o sonho de levar a cultura do café artesanal para todos os cantos da cidade. Fundado pelos irmãos Maria e João Silva, nossa cafeteria é um refúgio urbano onde cada xícara conta uma história.</p>
+                    <p>Trabalhamos diretamente com pequenos produtores brasileiros, garantindo não apenas a qualidade excepcional dos nossos grãos, mas também o comércio justo e sustentável.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>5+</h3>
+                            <p>Anos de tradição</p>
+                        </div>
+                        <div class="stat">
+                            <h3>15</h3>
+                            <p>Variedades de café</p>
+                        </div>
+                        <div class="stat">
+                            <h3>1000+</h3>
+                            <p>Clientes satisfeitos</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-coffee"></i>
+                        <p>Grãos selecionados</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2>Nosso Cardápio</h2>
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="coffee">Cafés</button>
+                <button class="category-btn" data-category="food">Acompanhamentos</button>
+                <button class="category-btn" data-category="desserts">Sobremesas</button>
+            </div>
+            
+            <div class="menu-items" id="menu-items">
+                <!-- Coffee Items -->
+                <div class="menu-item" data-category="coffee">
+                    <div class="item-image">
+                        <i class="fas fa-mug-hot"></i>
+                    </div>
+                    <div class="item-info">
+                        <h3>Espresso Aurora</h3>
+                        <p>Blend exclusivo da casa com notas de chocolate e caramelo</p>
+                        <span class="price">R$ 8,50</span>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="coffee">
+                    <div class="item-image">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <div class="item-info">
+                        <h3>Cappuccino Artesanal</h3>
+                        <p>Espresso, leite vaporizado e espuma cremosa com arte latte</p>
+                        <span class="price">R$ 12,00</span>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="coffee">
+                    <div class="item-image">
+                        <i class="fas fa-glass-whiskey"></i>
+                    </div>
+                    <div class="item-info">
+                        <h3>Cold Brew Especial</h3>
+                        <p>Café extraído a frio por 12 horas, servido no gelo</p>
+                        <span class="price">R$ 10,00</span>
+                    </div>
+                </div>
+
+                <!-- Food Items -->
+                <div class="menu-item" data-category="food" style="display: none;">
+                    <div class="item-image">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+                    <div class="item-info">
+                        <h3>Pão de Açúcar Integral</h3>
+                        <p>Pão artesanal integral com sementes e mel</p>
+                        <span class="price">R$ 6,50</span>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="food" style="display: none;">
+                    <div class="item-image">
+                        <i class="fas fa-cheese"></i>
+                    </div>
+                    <div class="item-info">
+                        <h3>Sanduíche Gourmet</h3>
+                        <p>Pão artesanal, queijo brie, presunto parma e rúcula</p>
+                        <span class="price">R$ 18,00</span>
+                    </div>
+                </div>
+
+                <!-- Dessert Items -->
+                <div class="menu-item" data-category="desserts" style="display: none;">
+                    <div class="item-image">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <div class="item-info">
+                        <h3>Brownie de Café</h3>
+                        <p>Brownie úmido com grãos de café e calda de chocolate</p>
+                        <span class="price">R$ 9,50</span>
+                    </div>
+                </div>
+                
+                <div class="menu-item" data-category="desserts" style="display: none;">
+                    <div class="item-image">
+                        <i class="fas fa-cookie-bite"></i>
+                    </div>
+                    <div class="item-info">
+                        <h3>Cheesecake de Baunilha</h3>
+                        <p>Cremoso cheesecake com calda de frutas vermelhas</p>
+                        <span class="price">R$ 12,50</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Nossa Cafeteria</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-store"></i>
+                        <p>Ambiente aconchegante</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-seedling"></i>
+                        <p>Grãos frescos</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-fire"></i>
+                        <p>Torra artesanal</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-heart"></i>
+                        <p>Feito com amor</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Venha nos Visitar</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Endereço</h3>
+                            <p>Rua das Flores, 123<br>Centro - São Paulo, SP</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Telefone</h3>
+                            <p>(11) 98765-4321</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Horário</h3>
+                            <p>Segunda a Sexta: 7h - 19h<br>
+                               Sábado e Domingo: 8h - 18h</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>contato@cafeaurora.com.br</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <input type="text" placeholder="Seu nome" required>
+                        <input type="email" placeholder="Seu email" required>
+                        <textarea placeholder="Sua mensagem" rows="5" required></textarea>
+                        <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Café Aurora</h3>
+                    <p>Despertando seus sentidos desde 2018</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#about">Sobre</a></li>
+                        <li><a href="#menu">Cardápio</a></li>
+                        <li><a href="#contact">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Receba novidades e promoções especiais</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="Seu email">
+                        <button type="submit">Inscrever</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Café Aurora. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
